@@ -1,3 +1,5 @@
+## v0.3.0 - 2026-12-28
+- Housekeeping release: dependency notes updated, docs polish.
 - 2026-12-21: changelog upkeep: reviewed open issues, nothing actionable
 - 2026-12-14: routine check: README examples verified against the current release
 - 2026-12-07: docs: clarified the quick start after user feedback
